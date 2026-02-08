@@ -25,11 +25,6 @@ uv sync
 
 Download and extract the pre-collected dataset (36GiB compressed):
 
-```bash
-make setup
-```
-
-This downloads `data.tar.zst` from [Cloudflare R2 Storage](https://s3.jbecker.dev/data.tar.zst) and extracts it to `data/`.
 
 ### Data Collection
 
@@ -81,24 +76,3 @@ This creates a zstd-compressed tar archive (`data.tar.zst`) and removes the `dat
 ├── docs/                   # Documentation
 └── output/                 # Analysis outputs (figures, CSVs)
 ```
-
-## Documentation
-
-- [Data Schemas](docs/SCHEMAS.md) - Parquet file schemas for markets and trades
-- [Writing Analyses](docs/ANALYSIS.md) - Guide for writing custom analysis scripts
-
-## Contributing
-
-If you'd like to contribute to this project, please open a pull-request with your changes, as well as detailed information on what is changed, added, or improved.
-
-For more information, see the [contributing guide](CONTRIBUTING.md).
-
-## Issues
-
-If you've found an issue or have a question, please open an issue [here](https://github.com/jon-becker/prediction-market-analysis/issues).
-
-## Research & Citations
-
-- Becker, J. (2026). _The Microstructure of Wealth Transfer in Prediction Markets_. Jbecker. https://jbecker.dev/research/prediction-market-microstructure
-
-If you have used or plan to use this dataset in your research, please reach out via [email](mailto:jonathan@jbecker.dev) or [Twitter](https://x.com/BeckerrJon) -- i'd love to hear about what you're using the data for! Additionally, feel free to open a PR and update this section with a link to your paper.
